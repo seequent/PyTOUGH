@@ -13,3 +13,7 @@ doc/*.lot
 doc/*.out
 doc/*.toc
 
+.venv/
+.idea/
+build/
+

@@ -722,7 +722,7 @@ class t2listing(object):
         """Detects whether the given string represents a line of results values, by seeing if
         it contains at least expected_floats floating point numbers."""
         from re import findall
-        return len(findall('\.[0-9]+', line)) >= expected_floats
+        return len(findall(r'\.[0-9]+', line)) >= expected_floats
 
     def skip_to_results_line(self, expected_floats):
         """Skips to the start of the next line of results values, returning the number
@@ -1494,7 +1494,7 @@ class t2historyfile(object):
             self._nkeys = 0
         cols = headers[self._nkeys + 1:]
         from re import sub
-        cols = [sub('\[.*\]','',col).strip() for col in cols] # remove units
+        cols = [sub(r'\[.*\]','',col).strip() for col in cols] # remove units
         self.column_name = cols
 
     def read_data_TOUGH2(self, configured):
