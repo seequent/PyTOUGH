@@ -2498,7 +2498,7 @@ class mulgrid(object):
             d = r * np.array([sin(theta), cos(theta)])
             l = [self.centre - d, self.centre + d]
             default_title = 'vertical slice ' + ("%3.0f" % float(line)).strip() + \
-                            '$^\circ$N'
+                            r'$^\circ$N'
         else:
             l = line
             default_title = 'vertical slice from (' + ("%7.0f" % l[0][0]).strip() + \
